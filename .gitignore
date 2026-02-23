@@ -1,0 +1,11 @@
+# Ignore local/sensitive configuration files
+/src/config/*.local.json
+
+# Node and build artifacts
+node_modules/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+screenlog.0

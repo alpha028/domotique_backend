@@ -1,0 +1,13 @@
+{
+  "database": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "db_user",
+    "password": "change_me",
+    "database": "domotique_dev"
+  },
+  "energyLogging": {
+    "interval": 2000,
+    "retentionDays": 30
+  }
+}

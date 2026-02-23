@@ -1,0 +1,24 @@
+{
+    "devices": [
+        {
+            "type": "tplink",
+            "model": "H110",
+            "ip": "198.51.100.10",
+            "token": "TOKEN_REMOVED",
+            "alias": "Living Room Plug (example)",
+            "min": 0,
+            "max": 2600,
+            "overload": 2200
+        },
+        {
+            "type": "shelly",
+            "model": "plug-s",
+            "ip": "198.51.100.11",
+            "token": "TOKEN_REMOVED",
+            "alias": "Tesla_charger (example)",
+            "min": 0,
+            "max": 3700,
+            "overload": 3400
+        }
+    ]
+}
